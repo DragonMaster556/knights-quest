@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Quest | Development Log</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Knight's Quest</h1>
+        <p>Unity Engine Architecture &amp; Static 2D Design Philosophy</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gameplay.html">Gameplay</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="development.html" class="active">Dev Log</a></li>
+            <li><a href="play_game.html">Play the Game Here</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <aside class="story-ribbon" aria-label="Ongoing Quest Chronicle">
+        <div class="story-ribbon-inner">
+            <span class="ribbon-badge">QUEST LORE</span>
+            <p><strong>The Siege of the Emerald Wood:</strong> Thirty Goblin Raiders have seized the woodland road and hoarded 900 Gold. Sir Gerald marches alone to defeat all 30 raiders and restore peace. <a href="story.html">Read Full Story &rarr;</a></p>
+        </div>
+    </aside>
+
+    <main>
+        <section>
+            <h2>Why Image-Based 2D Without Sprite Animations?</h2>
+            <div class="hud-bar">
+                <span class="hud-pill">ENGINE: UNITY 2D</span>
+                <span class="hud-pill">LANGUAGE: C#</span>
+                <span class="hud-pill">RENDERING: STATIC SPRITERENDERER</span>
+            </div>
+            <p>When planning <strong>Knight's Quest</strong> in Unity, a deliberate architectural decision was made to use static 2D images (<code>SpriteRenderer</code> components with single static textures for <code>Knight.webp</code> and <code>goblin.jpg</code>) rather than multi-frame Animator controllers and sprite sheets.</p>
+            <p>Focusing on static 2D imagery allowed 100% of development effort to go toward solid C# gameplay mechanics: responsive WASD/Space/Z controls, accurate damage math, floating world-space HP/XP bars, Gold and Level scaling, and a bug-free 30-goblin win condition.</p>
+        </section>
+
+        <section>
+            <h2>Development Milestones in Unity</h2>
+            <p>The game was constructed in five sequential stages from blank 2D project to playable WebGL build:</p>
+            <ol>
+                <li><strong>Scene &amp; 2D Asset Setup:</strong> Imported static 2D images for Sir Gerald and the Goblin raiders, configuring 2D Colliders, Rigidbody2D jumping, and the forest backdrop.</li>
+                <li><strong>Player &amp; Stat Scripting:</strong> Wrote C# scripts to store and update Sir Gerald's 3,000 HP, Gold, Level, and 3,000 XP progression variables in real time.</li>
+                <li><strong>Combat &amp; Damage System:</strong> Implemented melee hit detection bound to <strong>Z</strong> and <strong>Mouse Click</strong> so Sir Gerald can damage and defeat 300-HP Goblins while taking counter-damage.</li>
+                <li><strong>30-Goblin Spawning &amp; Win Condition:</strong> Placed and tracked all 30 goblin instances in the scene, linking each defeat to the <strong>Enemies Left</strong> counter that triggers victory at 0.</li>
+                <li><strong>WebGL Deployment &amp; Playtesting:</strong> Exported and published the playable build to Unity Play so visitors can test full 30-kill runs directly from the website.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Subhan Qureshi &bull; ITEC 2380 Web Development Final Project</p>
+        <p><a href="index.html">Home</a> &bull; <a href="story.html">Story</a> &bull; <a href="play_game.html">Play the Game Here</a> &bull; <a href="feedback.html">Submit Feedback</a></p>
+    </footer>
+</body>
+</html>

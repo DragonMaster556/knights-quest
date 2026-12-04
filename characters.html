@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Quest | Characters &amp; Enemies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Knight's Quest</h1>
+        <p>Hero and Enemy Profiles &amp; Combat Statistics</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gameplay.html">Gameplay</a></li>
+            <li><a href="characters.html" class="active">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="development.html">Dev Log</a></li>
+            <li><a href="play_game.html">Play the Game Here</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <aside class="story-ribbon" aria-label="Ongoing Quest Chronicle">
+        <div class="story-ribbon-inner">
+            <span class="ribbon-badge">QUEST LORE</span>
+            <p><strong>The Siege of the Emerald Wood:</strong> Thirty Goblin Raiders have seized the woodland road and hoarded 900 Gold. Sir Gerald marches alone to defeat all 30 raiders and restore peace. <a href="story.html">Read Full Story &rarr;</a></p>
+        </div>
+    </aside>
+
+    <main>
+        <section>
+            <h2>2D Entity Roster</h2>
+            <p>All characters in <strong>Knight's Quest</strong> are rendered using distinct, high-contrast 2D static images so players can immediately distinguish Sir Gerald from Goblin enemies on screen without visual clutter.</p>
+            <div class="flex-row">
+                <div class="flex-col">
+                    <h3>Sir Gerald (Player)</h3>
+                    <img src="Knight.webp" alt="Static 2D artwork of Sir Gerald in steel armor with a blue lion crest and greatsword">
+                    <p class="caption">Player-controlled Sir Gerald image asset (Knight.webp).</p>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Starting Vitality</span><span>3,000 HP</span></div>
+                        <div class="meter-track"><div class="meter-fill-hp"></div></div>
+                    </div>
+                    <p>Armored defender of the realm. Begins at Level 1 with 3,000 Health, 0 Gold, and 0 Experience, leveling up to Level 2+ as goblins are defeated.</p>
+                </div>
+                <div class="flex-col">
+                    <h3>Goblin Raider (Enemy Horde)</h3>
+                    <img src="goblin.jpg" alt="Static 2D artwork of an armored green Goblin wielding a cleaver and wooden shield">
+                    <p class="caption">Standard Level 1 Goblin enemy asset (goblin.jpg &bull; 30 total).</p>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Goblin Vitality</span><span>300 HP</span></div>
+                        <div class="meter-track"><div class="meter-fill-goblin"></div></div>
+                    </div>
+                    <p>Aggressive raiders armed with notched cleavers and wooden shields. Thirty Level 1 Goblins (300 HP each) stand between Sir Gerald and victory.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Combat &amp; Progression Stat Table</h2>
+            <p>The table below outlines the exact attributes and progression values configured inside the Unity build for Sir Gerald and the Goblin horde.</p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Entity / Stage</th>
+                            <th>Visual Type</th>
+                            <th>Health (HP)</th>
+                            <th>Attack Damage</th>
+                            <th>Gold Value</th>
+                            <th>XP Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Sir Gerald (Level 1)</td>
+                            <td>Static 2D Image</td>
+                            <td>3,000 HP</td>
+                            <td>100 DMG / Strike</td>
+                            <td>0 Gold (Start)</td>
+                            <td>0 / 3,000 XP</td>
+                        </tr>
+                        <tr>
+                            <td>Sir Gerald (Level 2)</td>
+                            <td>Static 2D Image</td>
+                            <td>3,000 Max HP</td>
+                            <td>150 DMG / Strike</td>
+                            <td>Accumulated</td>
+                            <td>Unlocked at 3,000 XP</td>
+                        </tr>
+                        <tr>
+                            <td>Goblin (Level 1)</td>
+                            <td>Static 2D Image</td>
+                            <td>300 HP</td>
+                            <td>50 DMG / Hit</td>
+                            <td>30 Gold Drop</td>
+                            <td>150 XP Drop</td>
+                        </tr>
+                        <tr>
+                            <td>All 30 Goblins (Total)</td>
+                            <td>30 Static Instances</td>
+                            <td>9,000 Combined HP</td>
+                            <td>50 DMG / Hit</td>
+                            <td>900 Total Gold</td>
+                            <td>4,500 Total XP</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Subhan Qureshi &bull; ITEC 2380 Web Development Final Project</p>
+        <p><a href="index.html">Home</a> &bull; <a href="story.html">Story</a> &bull; <a href="play_game.html">Play the Game Here</a> &bull; <a href="feedback.html">Submit Feedback</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Quest | Gameplay &amp; Mechanics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Knight's Quest</h1>
+        <p>Controls, Core Mechanics, and Victory Conditions</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gameplay.html" class="active">Gameplay</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="development.html">Dev Log</a></li>
+            <li><a href="play_game.html">Play the Game Here</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <aside class="story-ribbon" aria-label="Ongoing Quest Chronicle">
+        <div class="story-ribbon-inner">
+            <span class="ribbon-badge">QUEST LORE</span>
+            <p><strong>The Siege of the Emerald Wood:</strong> Thirty Goblin Raiders have seized the woodland road and hoarded 900 Gold. Sir Gerald marches alone to defeat all 30 raiders and restore peace. <a href="story.html">Read Full Story &rarr;</a></p>
+        </div>
+    </aside>
+
+    <main>
+        <section>
+            <h2>Controls &amp; How to Play</h2>
+            <div class="hud-bar">
+                <span class="hud-pill">MOVE: WASD / ARROWS</span>
+                <span class="hud-pill">JUMP: SPACE</span>
+                <span class="hud-pill">ATTACK: Z / CLICK</span>
+                <span class="hud-pill">RESTART: R &bull; QUIT: Q</span>
+            </div>
+            <p>In <strong>Knight's Quest</strong>, players control a static 2D image of <strong>Sir Gerald</strong> across a 2D forest battlefield in Unity. Your goal is to engage all 30 Level 1 Goblins in close combat, deplete their 300 HP health bars, and survive until zero enemies remain.</p>
+            <ul>
+                <li><strong>Movement &amp; Jumping:</strong> Use <strong>WASD</strong> or the <strong>Arrow Keys</strong> to traverse the arena and press <strong>Space</strong> to jump over incoming attacks or reposition.</li>
+                <li><strong>Combat &amp; Damage:</strong> Press <strong>Z</strong> or <strong>Left-Click</strong> within melee range to strike goblins until their 300 HP bar is empty.</li>
+                <li><strong>Session Controls:</strong> Press <strong>R</strong> at any time to restart your run or <strong>Q</strong> to quit the build.</li>
+                <li><strong>Victory Condition:</strong> Once the top-left counter reads <strong>Enemies Left: 0</strong>, the victory banner displays: <em>"Congratulations Knight! You have completed the Quest!"</em></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>The Four Core Attributes</h2>
+            <div class="flex-row">
+                <div class="flex-col">
+                    <h3>Health (3,000 HP)</h3>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Sir Gerald Vitality</span><span>3000 / 3000 HP</span></div>
+                        <div class="meter-track"><div class="meter-fill-hp"></div></div>
+                    </div>
+                    <p>Displayed directly above Sir Gerald via a green health bar. Taking hits from goblins reduces your current HP. If HP reaches zero before all 30 goblins fall, the quest ends in defeat.</p>
+                </div>
+                <div class="flex-col">
+                    <h3>Gold (Up to 900)</h3>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Campaign Plunder</span><span>30 Gold / Kill</span></div>
+                        <div class="meter-track"><div class="meter-fill-xp"></div></div>
+                    </div>
+                    <p>Tracked in the top-left HUD counter. Each goblin defeated awards 30 Gold, culminating in 900 Gold upon clearing all 30 enemies.</p>
+                </div>
+                <div class="flex-col">
+                    <h3>Experience (3,000 XP)</h3>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Level Threshold</span><span>3,000 XP</span></div>
+                        <div class="meter-track"><div class="meter-fill-goblin"></div></div>
+                    </div>
+                    <p>Earned with every goblin kill. Filling the 3,000 XP gauge automatically promotes Sir Gerald to the next Level during your run.</p>
+                </div>
+                <div class="flex-col">
+                    <h3>Level Progression</h3>
+                    <div class="stat-meter">
+                        <div class="stat-label"><span>Knight Rank</span><span>LVL 1 &rarr; LVL 2+</span></div>
+                        <div class="meter-track"><div class="meter-fill-xp"></div></div>
+                    </div>
+                    <p>Starts at Level 1. Reaching Level 2 strengthens Sir Gerald's combat output so you can finish off the remaining goblin horde.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Subhan Qureshi &bull; ITEC 2380 Web Development Final Project</p>
+        <p><a href="index.html">Home</a> &bull; <a href="story.html">Story</a> &bull; <a href="play_game.html">Play the Game Here</a> &bull; <a href="feedback.html">Submit Feedback</a></p>
+    </footer>
+</body>
+</html>

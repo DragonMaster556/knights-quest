@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight's Quest | Playtester Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Knight's Quest</h1>
+        <p>Submit Playtest Results, Bug Reports, and Balance Feedback</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="story.html">Story</a></li>
+            <li><a href="gameplay.html">Gameplay</a></li>
+            <li><a href="characters.html">Characters</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="development.html">Dev Log</a></li>
+            <li><a href="play_game.html">Play the Game Here</a></li>
+            <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <aside class="story-ribbon" aria-label="Ongoing Quest Chronicle">
+        <div class="story-ribbon-inner">
+            <span class="ribbon-badge">QUEST LORE</span>
+            <p><strong>The Siege of the Emerald Wood:</strong> Thirty Goblin Raiders have seized the woodland road and hoarded 900 Gold. Sir Gerald marches alone to defeat all 30 raiders and restore peace. <a href="story.html">Read Full Story &rarr;</a></p>
+        </div>
+    </aside>
+
+    <main>
+        <section>
+            <h2>Share Your Quest Experience</h2>
+            <p>Did you guide Sir Gerald to defeat all 30 goblins and collect all 900 Gold, or did the horde overwhelm you? Use the form below to report bugs, rate the combat balance, or suggest features for future updates.</p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="player-name">Player Name:</label>
+                    <input type="text" id="player-name" name="player_name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="player-email">Email Address:</label>
+                    <input type="email" id="player-email" name="player_email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="goblins-defeated">How Many Goblins Did You Defeat?</label>
+                    <select id="goblins-defeated" name="goblins_defeated">
+                        <option value="0-10">0 - 10 Goblins (Early Defeat)</option>
+                        <option value="11-20">11 - 20 Goblins (Halfway There)</option>
+                        <option value="21-29">21 - 29 Goblins (So Close!)</option>
+                        <option value="30">All 30 Goblins (900 Gold Victory!)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>How Was the Game Difficulty?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="difficulty" value="easy"> Too Easy</label>
+                        <label><input type="radio" name="difficulty" value="balanced" checked> Well Balanced</label>
+                        <label><input type="radio" name="difficulty" value="hard"> Too Difficult</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Feedback or Bug Report:</label>
+                    <textarea id="comments" name="comments" rows="5" placeholder="Share your thoughts on Sir Gerald's 3,000 HP balance, controls, or 2D visuals..." required></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="btn">Submit Feedback</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Subhan Qureshi &bull; ITEC 2380 Web Development Final Project</p>
+        <p><a href="index.html">Home</a> &bull; <a href="story.html">Story</a> &bull; <a href="play_game.html">Play the Game Here</a></p>
+    </footer>
+</body>
+</html>
